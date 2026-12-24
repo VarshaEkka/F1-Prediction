@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Data
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# FastF1 cache
+cache/
+
+# Machine learning models
+models/*.pkl
+models/*.joblib
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
