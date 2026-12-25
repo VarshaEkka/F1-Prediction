@@ -1,0 +1,480 @@
+Year,Round,Race,DriverId,ConstructorId,GridPositionClean,QualifyingPosition,FinishPosition,PredictedPosition,PredictionError,RawPrediction,AbsoluteError
+2025,1,Australian Grand Prix,albon,williams,6.0,6.0,5,9.0,4.0,10.298766340591502,4.0
+2025,1,Australian Grand Prix,alonso,aston_martin,12.0,12.0,17,10.0,-7.0,11.105442944789147,7.0
+2025,1,Australian Grand Prix,antonelli,mercedes,16.0,16.0,4,13.0,9.0,13.327538141025435,9.0
+2025,1,Australian Grand Prix,bearman,haas,20.0,20.0,14,15.0,1.0,13.37909815662058,1.0
+2025,1,Australian Grand Prix,bortoleto,sauber,15.0,15.0,16,16.0,0.0,13.56207300428001,0.0
+2025,1,Australian Grand Prix,doohan,alpine,14.0,14.0,19,20.0,1.0,17.102511516975724,1.0
+2025,1,Australian Grand Prix,gasly,alpine,9.0,9.0,11,8.0,-3.0,10.122085043405079,3.0
+2025,1,Australian Grand Prix,hadjar,rb,11.0,11.0,20,14.0,-6.0,13.37745159319018,6.0
+2025,1,Australian Grand Prix,hamilton,ferrari,8.0,8.0,10,6.0,-4.0,6.868017235633463,4.0
+2025,1,Australian Grand Prix,hulkenberg,sauber,17.0,17.0,7,18.0,11.0,14.472069295117706,11.0
+2025,1,Australian Grand Prix,lawson,red_bull,19.0,18.0,15,11.0,-4.0,11.196817606652164,4.0
+2025,1,Australian Grand Prix,leclerc,ferrari,7.0,7.0,8,5.0,-3.0,5.360782692652417,3.0
+2025,1,Australian Grand Prix,max_verstappen,red_bull,3.0,3.0,2,3.0,1.0,4.453988168081352,1.0
+2025,1,Australian Grand Prix,norris,mclaren,1.0,1.0,1,1.0,0.0,3.4659434743142947,0.0
+2025,1,Australian Grand Prix,ocon,haas,18.0,19.0,13,17.0,4.0,14.459397817714962,4.0
+2025,1,Australian Grand Prix,piastri,mclaren,2.0,2.0,9,2.0,-7.0,3.9650266646976906,7.0
+2025,1,Australian Grand Prix,russell,mercedes,4.0,4.0,3,4.0,1.0,5.093986764166017,1.0
+2025,1,Australian Grand Prix,sainz,williams,10.0,10.0,18,19.0,1.0,15.720943392247872,1.0
+2025,1,Australian Grand Prix,stroll,aston_martin,13.0,13.0,6,12.0,6.0,12.31875089817151,6.0
+2025,1,Australian Grand Prix,tsunoda,rb,5.0,5.0,12,7.0,-5.0,9.08456286460272,5.0
+2025,2,Chinese Grand Prix,albon,williams,10.0,10.0,7,9.0,2.0,11.430283395772326,2.0
+2025,2,Chinese Grand Prix,alonso,aston_martin,13.0,13.0,17,20.0,3.0,18.138553113371763,3.0
+2025,2,Chinese Grand Prix,antonelli,mercedes,8.0,8.0,6,7.0,1.0,10.742286358651354,1.0
+2025,2,Chinese Grand Prix,bearman,haas,17.0,17.0,8,17.0,9.0,14.646415004244055,9.0
+2025,2,Chinese Grand Prix,bortoleto,sauber,19.0,19.0,14,19.0,5.0,15.525785450752,5.0
+2025,2,Chinese Grand Prix,doohan,alpine,18.0,18.0,13,16.0,3.0,13.911236068477638,3.0
+2025,2,Chinese Grand Prix,gasly,alpine,16.0,16.0,20,11.0,-9.0,11.760509337729907,9.0
+2025,2,Chinese Grand Prix,hadjar,rb,7.0,7.0,11,18.0,7.0,14.876368082426348,7.0
+2025,2,Chinese Grand Prix,hamilton,ferrari,5.0,5.0,19,6.0,-13.0,6.48143626566348,13.0
+2025,2,Chinese Grand Prix,hulkenberg,sauber,12.0,12.0,15,14.0,-1.0,13.025041535532363,1.0
+2025,2,Chinese Grand Prix,lawson,red_bull,20.0,20.0,12,10.0,-2.0,11.51270820729076,2.0
+2025,2,Chinese Grand Prix,leclerc,ferrari,6.0,6.0,18,3.0,-15.0,6.042606506628817,15.0
+2025,2,Chinese Grand Prix,max_verstappen,red_bull,4.0,4.0,4,1.0,-3.0,4.707077283604361,3.0
+2025,2,Chinese Grand Prix,norris,mclaren,3.0,3.0,2,4.0,2.0,6.152137333559284,2.0
+2025,2,Chinese Grand Prix,ocon,haas,11.0,11.0,5,12.0,7.0,11.926825453425655,7.0
+2025,2,Chinese Grand Prix,piastri,mclaren,1.0,1.0,1,5.0,4.0,6.279938826339071,4.0
+2025,2,Chinese Grand Prix,russell,mercedes,2.0,2.0,3,2.0,-1.0,5.673685289830358,1.0
+2025,2,Chinese Grand Prix,sainz,williams,15.0,15.0,10,13.0,3.0,12.39363706390947,3.0
+2025,2,Chinese Grand Prix,stroll,aston_martin,14.0,14.0,9,15.0,6.0,13.034892675899542,6.0
+2025,2,Chinese Grand Prix,tsunoda,rb,9.0,9.0,16,8.0,-8.0,11.100344099751162,8.0
+2025,3,Japanese Grand Prix,albon,williams,9.0,9.0,9,10.0,1.0,11.360600271094707,1.0
+2025,3,Japanese Grand Prix,alonso,aston_martin,12.0,13.0,11,12.0,1.0,11.531463660275335,1.0
+2025,3,Japanese Grand Prix,antonelli,mercedes,6.0,6.0,6,7.0,1.0,9.438973551544308,1.0
+2025,3,Japanese Grand Prix,bearman,haas,10.0,10.0,10,11.0,1.0,11.512512769973265,1.0
+2025,3,Japanese Grand Prix,bortoleto,sauber,17.0,17.0,19,20.0,1.0,16.63769501236866,1.0
+2025,3,Japanese Grand Prix,doohan,alpine,19.0,19.0,15,19.0,4.0,15.227940950164456,4.0
+2025,3,Japanese Grand Prix,gasly,alpine,11.0,11.0,13,13.0,0.0,12.11635366099825,0.0
+2025,3,Japanese Grand Prix,hadjar,rb,7.0,7.0,8,9.0,1.0,10.733198221755213,1.0
+2025,3,Japanese Grand Prix,hamilton,ferrari,8.0,8.0,7,6.0,-1.0,7.937696032839445,1.0
+2025,3,Japanese Grand Prix,hulkenberg,sauber,16.0,16.0,16,18.0,2.0,14.954786309325453,2.0
+2025,3,Japanese Grand Prix,lawson,rb,13.0,14.0,17,15.0,-2.0,13.366972320242505,2.0
+2025,3,Japanese Grand Prix,leclerc,ferrari,4.0,4.0,4,3.0,-1.0,5.290185472967972,1.0
+2025,3,Japanese Grand Prix,max_verstappen,red_bull,1.0,1.0,1,2.0,1.0,4.977761659986031,1.0
+2025,3,Japanese Grand Prix,norris,mclaren,2.0,2.0,2,1.0,-1.0,4.223538946693459,1.0
+2025,3,Japanese Grand Prix,ocon,haas,18.0,18.0,18,16.0,-2.0,13.752255243818501,2.0
+2025,3,Japanese Grand Prix,piastri,mclaren,3.0,3.0,3,4.0,1.0,5.752192735084705,1.0
+2025,3,Japanese Grand Prix,russell,mercedes,5.0,5.0,5,5.0,0.0,6.298372887878634,0.0
+2025,3,Japanese Grand Prix,sainz,williams,15.0,12.0,14,14.0,0.0,12.360758325891355,0.0
+2025,3,Japanese Grand Prix,stroll,aston_martin,20.0,20.0,20,17.0,-3.0,14.401238763126834,3.0
+2025,3,Japanese Grand Prix,tsunoda,red_bull,14.0,15.0,12,8.0,-4.0,10.625621584212329,4.0
+2025,4,Bahrain Grand Prix,albon,williams,15.0,15.0,12,15.0,3.0,14.090933619702852,3.0
+2025,4,Bahrain Grand Prix,alonso,aston_martin,13.0,13.0,15,11.0,-4.0,12.339049988997008,4.0
+2025,4,Bahrain Grand Prix,antonelli,mercedes,5.0,4.0,11,6.0,-5.0,7.803571658361969,5.0
+2025,4,Bahrain Grand Prix,bearman,haas,20.0,20.0,10,18.0,8.0,14.805893348195719,8.0
+2025,4,Bahrain Grand Prix,bortoleto,sauber,18.0,18.0,18,20.0,2.0,16.612476458880238,2.0
+2025,4,Bahrain Grand Prix,doohan,alpine,11.0,11.0,14,13.0,-1.0,13.034576272740136,1.0
+2025,4,Bahrain Grand Prix,gasly,alpine,4.0,5.0,7,9.0,2.0,9.774151165104389,2.0
+2025,4,Bahrain Grand Prix,hadjar,rb,12.0,12.0,13,12.0,-1.0,12.587218106088168,1.0
+2025,4,Bahrain Grand Prix,hamilton,ferrari,9.0,9.0,5,7.0,2.0,8.312856769647084,2.0
+2025,4,Bahrain Grand Prix,hulkenberg,sauber,16.0,16.0,20,19.0,-1.0,14.986458483672365,1.0
+2025,4,Bahrain Grand Prix,lawson,rb,17.0,17.0,16,17.0,1.0,14.658655851598976,1.0
+2025,4,Bahrain Grand Prix,leclerc,ferrari,2.0,3.0,4,2.0,-2.0,5.029489294530337,2.0
+2025,4,Bahrain Grand Prix,max_verstappen,red_bull,7.0,7.0,6,5.0,-1.0,6.876136808277545,1.0
+2025,4,Bahrain Grand Prix,norris,mclaren,6.0,6.0,3,4.0,1.0,6.266915139316518,1.0
+2025,4,Bahrain Grand Prix,ocon,haas,14.0,14.0,8,14.0,6.0,13.729067054749676,6.0
+2025,4,Bahrain Grand Prix,piastri,mclaren,1.0,1.0,1,1.0,0.0,4.748974515421267,0.0
+2025,4,Bahrain Grand Prix,russell,mercedes,3.0,2.0,2,3.0,1.0,5.740823561079833,1.0
+2025,4,Bahrain Grand Prix,sainz,williams,8.0,8.0,19,10.0,-9.0,10.174254616933622,9.0
+2025,4,Bahrain Grand Prix,stroll,aston_martin,19.0,19.0,17,16.0,-1.0,14.185756659698969,1.0
+2025,4,Bahrain Grand Prix,tsunoda,red_bull,10.0,10.0,9,8.0,-1.0,9.539266253310037,1.0
+2025,5,Saudi Arabian Grand Prix,albon,williams,11.0,11.0,9,9.0,0.0,12.54084151338184,0.0
+2025,5,Saudi Arabian Grand Prix,alonso,aston_martin,13.0,13.0,11,10.0,-1.0,12.547410324263703,1.0
+2025,5,Saudi Arabian Grand Prix,antonelli,mercedes,5.0,5.0,6,7.0,1.0,8.417875271171036,1.0
+2025,5,Saudi Arabian Grand Prix,bearman,haas,15.0,15.0,13,13.0,0.0,13.618101710737278,0.0
+2025,5,Saudi Arabian Grand Prix,bortoleto,sauber,20.0,20.0,18,19.0,1.0,16.902260624383448,1.0
+2025,5,Saudi Arabian Grand Prix,doohan,alpine,17.0,17.0,17,15.0,-2.0,14.366285814480786,2.0
+2025,5,Saudi Arabian Grand Prix,gasly,alpine,9.0,9.0,20,20.0,0.0,17.565635100625535,0.0
+2025,5,Saudi Arabian Grand Prix,hadjar,rb,14.0,14.0,10,12.0,2.0,13.501004479210113,2.0
+2025,5,Saudi Arabian Grand Prix,hamilton,ferrari,7.0,7.0,7,5.0,-2.0,6.703824448694317,2.0
+2025,5,Saudi Arabian Grand Prix,hulkenberg,sauber,18.0,18.0,15,17.0,2.0,15.491586148317744,2.0
+2025,5,Saudi Arabian Grand Prix,lawson,rb,12.0,12.0,12,11.0,-1.0,13.28081537484786,1.0
+2025,5,Saudi Arabian Grand Prix,leclerc,ferrari,4.0,4.0,3,3.0,0.0,4.843301959099769,0.0
+2025,5,Saudi Arabian Grand Prix,max_verstappen,red_bull,1.0,1.0,2,2.0,0.0,4.5647377477343705,0.0
+2025,5,Saudi Arabian Grand Prix,norris,mclaren,10.0,10.0,4,6.0,2.0,7.894130322530053,2.0
+2025,5,Saudi Arabian Grand Prix,ocon,haas,19.0,19.0,14,16.0,2.0,14.460537049507126,2.0
+2025,5,Saudi Arabian Grand Prix,piastri,mclaren,2.0,2.0,1,1.0,0.0,4.342382992892349,0.0
+2025,5,Saudi Arabian Grand Prix,russell,mercedes,3.0,3.0,5,4.0,-1.0,5.369181819641614,1.0
+2025,5,Saudi Arabian Grand Prix,sainz,williams,6.0,6.0,8,8.0,0.0,9.300534745094797,0.0
+2025,5,Saudi Arabian Grand Prix,stroll,aston_martin,16.0,16.0,16,14.0,-2.0,14.268232915583868,2.0
+2025,5,Saudi Arabian Grand Prix,tsunoda,red_bull,8.0,8.0,19,18.0,-1.0,16.72087603855001,1.0
+2025,6,Miami Grand Prix,albon,williams,7.0,7.0,5,9.0,4.0,10.08737762487927,4.0
+2025,6,Miami Grand Prix,alonso,aston_martin,17.0,17.0,15,14.0,-1.0,13.607528295304164,1.0
+2025,6,Miami Grand Prix,antonelli,mercedes,3.0,3.0,6,7.0,1.0,8.402284891580424,1.0
+2025,6,Miami Grand Prix,bearman,haas,19.0,20.0,19,20.0,1.0,17.90728695192201,1.0
+2025,6,Miami Grand Prix,bortoleto,sauber,13.0,13.0,18,18.0,0.0,15.368779013551611,0.0
+2025,6,Miami Grand Prix,doohan,alpine,14.0,14.0,20,19.0,-1.0,17.798618609947276,1.0
+2025,6,Miami Grand Prix,gasly,alpine,20.0,18.0,13,13.0,0.0,13.322231176670766,0.0
+2025,6,Miami Grand Prix,hadjar,rb,11.0,11.0,11,12.0,1.0,12.331782549131617,1.0
+2025,6,Miami Grand Prix,hamilton,ferrari,12.0,12.0,8,6.0,-2.0,8.288230106322828,2.0
+2025,6,Miami Grand Prix,hulkenberg,sauber,16.0,16.0,14,17.0,3.0,14.4337102472421,3.0
+2025,6,Miami Grand Prix,lawson,rb,15.0,15.0,17,15.0,-2.0,13.987705610992354,2.0
+2025,6,Miami Grand Prix,leclerc,ferrari,8.0,8.0,7,5.0,-2.0,6.804444581256058,2.0
+2025,6,Miami Grand Prix,max_verstappen,red_bull,1.0,1.0,4,1.0,-3.0,4.705620724516269,3.0
+2025,6,Miami Grand Prix,norris,mclaren,2.0,2.0,2,2.0,0.0,5.022953555620176,0.0
+2025,6,Miami Grand Prix,ocon,haas,9.0,9.0,12,11.0,-1.0,11.199462792813415,1.0
+2025,6,Miami Grand Prix,piastri,mclaren,4.0,4.0,1,3.0,2.0,5.458772311455958,2.0
+2025,6,Miami Grand Prix,russell,mercedes,5.0,5.0,3,4.0,1.0,5.983147224624834,1.0
+2025,6,Miami Grand Prix,sainz,williams,6.0,6.0,9,8.0,-1.0,9.290820565987715,1.0
+2025,6,Miami Grand Prix,stroll,aston_martin,18.0,19.0,16,16.0,0.0,14.072588505960763,0.0
+2025,6,Miami Grand Prix,tsunoda,red_bull,10.0,10.0,10,10.0,0.0,10.311641473758668,0.0
+2025,7,Emilia Romagna Grand Prix,albon,williams,7.0,7.0,5,9.0,4.0,10.24469312062583,4.0
+2025,7,Emilia Romagna Grand Prix,alonso,aston_martin,5.0,5.0,11,5.0,-6.0,8.272337959088757,6.0
+2025,7,Emilia Romagna Grand Prix,antonelli,mercedes,13.0,13.0,19,14.0,-5.0,11.545240915884191,5.0
+2025,7,Emilia Romagna Grand Prix,bearman,haas,19.0,16.0,17,18.0,1.0,14.798018381927095,1.0
+2025,7,Emilia Romagna Grand Prix,bortoleto,sauber,14.0,14.0,18,20.0,2.0,15.887805056399934,2.0
+2025,7,Emilia Romagna Grand Prix,colapinto,alpine,16.0,15.0,16,15.0,-1.0,13.27754283140358,1.0
+2025,7,Emilia Romagna Grand Prix,gasly,alpine,10.0,10.0,13,13.0,0.0,11.380643736938742,0.0
+2025,7,Emilia Romagna Grand Prix,hadjar,rb,9.0,9.0,9,12.0,3.0,11.333166245509492,3.0
+2025,7,Emilia Romagna Grand Prix,hamilton,ferrari,12.0,12.0,4,6.0,2.0,8.556916321399278,2.0
+2025,7,Emilia Romagna Grand Prix,hulkenberg,sauber,17.0,17.0,12,19.0,7.0,15.47270759109835,7.0
+2025,7,Emilia Romagna Grand Prix,lawson,rb,15.0,16.0,14,16.0,2.0,14.700922912428517,2.0
+2025,7,Emilia Romagna Grand Prix,leclerc,ferrari,11.0,11.0,6,7.0,1.0,8.675037064435815,1.0
+2025,7,Emilia Romagna Grand Prix,max_verstappen,red_bull,2.0,2.0,1,1.0,0.0,4.211004214440393,0.0
+2025,7,Emilia Romagna Grand Prix,norris,mclaren,4.0,4.0,2,3.0,1.0,5.319457671210286,1.0
+2025,7,Emilia Romagna Grand Prix,ocon,haas,18.0,18.0,20,17.0,-3.0,14.763631534676872,3.0
+2025,7,Emilia Romagna Grand Prix,piastri,mclaren,1.0,1.0,3,2.0,-1.0,4.373553152180866,1.0
+2025,7,Emilia Romagna Grand Prix,russell,mercedes,3.0,3.0,7,4.0,-3.0,5.811800170843271,3.0
+2025,7,Emilia Romagna Grand Prix,sainz,williams,6.0,6.0,8,8.0,0.0,9.260352380184184,0.0
+2025,7,Emilia Romagna Grand Prix,stroll,aston_martin,8.0,8.0,15,10.0,-5.0,10.805096616232364,5.0
+2025,7,Emilia Romagna Grand Prix,tsunoda,red_bull,20.0,20.0,10,11.0,1.0,11.110103208248399,1.0
+2025,8,Monaco Grand Prix,albon,williams,10.0,10.0,9,11.0,2.0,11.372302113361405,2.0
+2025,8,Monaco Grand Prix,alonso,aston_martin,6.0,7.0,19,6.0,-13.0,8.870027395614837,13.0
+2025,8,Monaco Grand Prix,antonelli,mercedes,15.0,15.0,18,10.0,-8.0,11.357288503192159,8.0
+2025,8,Monaco Grand Prix,bearman,haas,20.0,17.0,12,19.0,7.0,15.14580461910078,7.0
+2025,8,Monaco Grand Prix,bortoleto,sauber,16.0,16.0,14,20.0,6.0,16.100005259317506,6.0
+2025,8,Monaco Grand Prix,colapinto,alpine,18.0,20.0,13,18.0,5.0,14.892758239379702,5.0
+2025,8,Monaco Grand Prix,gasly,alpine,17.0,18.0,20,16.0,-4.0,14.42735051152685,4.0
+2025,8,Monaco Grand Prix,hadjar,rb,5.0,6.0,6,7.0,1.0,9.661908655521,1.0
+2025,8,Monaco Grand Prix,hamilton,ferrari,7.0,4.0,5,2.0,-3.0,4.143502152300336,3.0
+2025,8,Monaco Grand Prix,hulkenberg,sauber,13.0,13.0,16,15.0,-1.0,14.196435667485574,1.0
+2025,8,Monaco Grand Prix,lawson,rb,9.0,9.0,8,13.0,5.0,11.4507376026292,5.0
+2025,8,Monaco Grand Prix,leclerc,ferrari,2.0,2.0,2,1.0,-1.0,3.870370264501024,1.0
+2025,8,Monaco Grand Prix,max_verstappen,red_bull,4.0,5.0,4,5.0,1.0,5.759100647559001,1.0
+2025,8,Monaco Grand Prix,norris,mclaren,1.0,1.0,1,3.0,2.0,4.679812611387139,2.0
+2025,8,Monaco Grand Prix,ocon,haas,8.0,8.0,7,12.0,5.0,11.436800720791497,5.0
+2025,8,Monaco Grand Prix,piastri,mclaren,3.0,3.0,3,4.0,1.0,5.38279747971449,1.0
+2025,8,Monaco Grand Prix,russell,mercedes,14.0,14.0,11,8.0,-3.0,9.842567158830313,3.0
+2025,8,Monaco Grand Prix,sainz,williams,11.0,11.0,10,14.0,4.0,12.014906235193925,4.0
+2025,8,Monaco Grand Prix,stroll,aston_martin,19.0,19.0,15,17.0,2.0,14.47434975464055,2.0
+2025,8,Monaco Grand Prix,tsunoda,red_bull,12.0,12.0,17,9.0,-8.0,10.424829099039986,8.0
+2025,9,Spanish Grand Prix,albon,williams,11.0,11.0,19,11.0,-8.0,11.70451799569217,8.0
+2025,9,Spanish Grand Prix,alonso,aston_martin,10.0,10.0,9,9.0,0.0,10.962828161162447,0.0
+2025,9,Spanish Grand Prix,antonelli,mercedes,6.0,6.0,18,7.0,-11.0,7.836940643754825,11.0
+2025,9,Spanish Grand Prix,bearman,haas,14.0,15.0,17,14.0,-3.0,13.532085391244888,3.0
+2025,9,Spanish Grand Prix,bortoleto,sauber,12.0,12.0,12,17.0,5.0,14.375956389960383,5.0
+2025,9,Spanish Grand Prix,colapinto,alpine,18.0,19.0,15,18.0,3.0,14.683546024767761,3.0
+2025,9,Spanish Grand Prix,gasly,alpine,8.0,8.0,8,10.0,2.0,11.255745627448615,2.0
+2025,9,Spanish Grand Prix,hadjar,rb,9.0,9.0,7,8.0,1.0,10.898985981338202,1.0
+2025,9,Spanish Grand Prix,hamilton,ferrari,5.0,5.0,6,4.0,-2.0,4.87237905160983,2.0
+2025,9,Spanish Grand Prix,hulkenberg,sauber,15.0,16.0,5,19.0,14.0,15.24241367632966,14.0
+2025,9,Spanish Grand Prix,lawson,rb,13.0,13.0,11,13.0,2.0,12.961027362173288,2.0
+2025,9,Spanish Grand Prix,leclerc,ferrari,7.0,7.0,3,5.0,2.0,5.593554694781274,2.0
+2025,9,Spanish Grand Prix,max_verstappen,red_bull,3.0,3.0,10,2.0,-8.0,4.673497932829727,8.0
+2025,9,Spanish Grand Prix,norris,mclaren,2.0,2.0,2,1.0,-1.0,4.601303105717528,1.0
+2025,9,Spanish Grand Prix,ocon,haas,16.0,17.0,16,16.0,0.0,14.061508770740218,0.0
+2025,9,Spanish Grand Prix,piastri,mclaren,1.0,1.0,1,3.0,2.0,4.695465371736167,2.0
+2025,9,Spanish Grand Prix,russell,mercedes,4.0,4.0,4,6.0,2.0,6.46897494205262,2.0
+2025,9,Spanish Grand Prix,sainz,williams,17.0,18.0,14,15.0,1.0,13.876275481492883,1.0
+2025,9,Spanish Grand Prix,tsunoda,red_bull,19.0,20.0,13,12.0,-1.0,11.960383218465335,1.0
+2025,10,Canadian Grand Prix,albon,williams,9.0,10.0,20,9.0,-11.0,10.900913856187898,11.0
+2025,10,Canadian Grand Prix,alonso,aston_martin,6.0,6.0,7,8.0,1.0,8.032773652506899,1.0
+2025,10,Canadian Grand Prix,antonelli,mercedes,4.0,4.0,3,7.0,4.0,7.752712553230247,4.0
+2025,10,Canadian Grand Prix,bearman,haas,13.0,14.0,11,15.0,4.0,13.826150917411026,4.0
+2025,10,Canadian Grand Prix,bortoleto,sauber,15.0,16.0,14,20.0,6.0,15.165496453738548,6.0
+2025,10,Canadian Grand Prix,colapinto,alpine,10.0,12.0,13,12.0,-1.0,12.588271496448526,1.0
+2025,10,Canadian Grand Prix,gasly,alpine,20.0,20.0,15,19.0,4.0,14.681675591365465,4.0
+2025,10,Canadian Grand Prix,hadjar,rb,12.0,9.0,16,10.0,-6.0,11.189251289230834,6.0
+2025,10,Canadian Grand Prix,hamilton,ferrari,5.0,5.0,6,1.0,-5.0,4.893540898202033,5.0
+2025,10,Canadian Grand Prix,hulkenberg,sauber,11.0,13.0,8,13.0,5.0,13.207779489389084,5.0
+2025,10,Canadian Grand Prix,lawson,rb,19.0,19.0,19,18.0,-1.0,14.442818580221486,1.0
+2025,10,Canadian Grand Prix,leclerc,ferrari,8.0,8.0,5,6.0,1.0,6.4978805673640005,1.0
+2025,10,Canadian Grand Prix,max_verstappen,red_bull,2.0,2.0,2,3.0,1.0,5.079835119163867,1.0
+2025,10,Canadian Grand Prix,norris,mclaren,7.0,7.0,18,5.0,-13.0,6.494150386318837,13.0
+2025,10,Canadian Grand Prix,ocon,haas,14.0,15.0,9,16.0,7.0,13.942251856406248,7.0
+2025,10,Canadian Grand Prix,piastri,mclaren,3.0,3.0,4,2.0,-2.0,4.938852981508943,2.0
+2025,10,Canadian Grand Prix,russell,mercedes,1.0,1.0,1,4.0,3.0,5.734959898604202,3.0
+2025,10,Canadian Grand Prix,sainz,williams,16.0,17.0,10,17.0,7.0,14.102473528596764,7.0
+2025,10,Canadian Grand Prix,stroll,aston_martin,17.0,18.0,17,14.0,-3.0,13.784906881777237,3.0
+2025,10,Canadian Grand Prix,tsunoda,red_bull,18.0,11.0,12,11.0,-1.0,11.195393042379202,1.0
+2025,11,Austrian Grand Prix,albon,williams,12.0,12.0,17,10.0,-7.0,12.11503534501275,7.0
+2025,11,Austrian Grand Prix,alonso,aston_martin,11.0,11.0,7,7.0,0.0,11.409749832760316,0.0
+2025,11,Austrian Grand Prix,antonelli,mercedes,9.0,9.0,19,18.0,-1.0,16.918902242209473,1.0
+2025,11,Austrian Grand Prix,bearman,haas,15.0,15.0,11,15.0,4.0,13.798704057525846,4.0
+2025,11,Austrian Grand Prix,bortoleto,sauber,8.0,8.0,8,11.0,3.0,12.166029443477083,3.0
+2025,11,Austrian Grand Prix,colapinto,alpine,14.0,14.0,15,14.0,-1.0,13.653197891321563,1.0
+2025,11,Austrian Grand Prix,gasly,alpine,10.0,10.0,13,8.0,-5.0,11.458425931950092,5.0
+2025,11,Austrian Grand Prix,hadjar,rb,13.0,13.0,12,12.0,0.0,13.020227506381943,0.0
+2025,11,Austrian Grand Prix,hamilton,ferrari,4.0,4.0,4,2.0,-2.0,4.266914493463311,2.0
+2025,11,Austrian Grand Prix,hulkenberg,sauber,20.0,20.0,9,17.0,8.0,15.319203738880974,8.0
+2025,11,Austrian Grand Prix,lawson,rb,6.0,6.0,6,6.0,0.0,9.937841701279574,0.0
+2025,11,Austrian Grand Prix,leclerc,ferrari,2.0,2.0,3,1.0,-2.0,3.8652090336362983,2.0
+2025,11,Austrian Grand Prix,max_verstappen,red_bull,7.0,7.0,18,19.0,1.0,17.475926298637688,1.0
+2025,11,Austrian Grand Prix,norris,mclaren,1.0,1.0,1,3.0,2.0,5.060086716117203,2.0
+2025,11,Austrian Grand Prix,ocon,haas,17.0,17.0,10,16.0,6.0,14.36522364181565,6.0
+2025,11,Austrian Grand Prix,piastri,mclaren,3.0,3.0,2,4.0,2.0,5.6008572172660225,2.0
+2025,11,Austrian Grand Prix,russell,mercedes,5.0,5.0,5,5.0,0.0,7.507046813394098,0.0
+2025,11,Austrian Grand Prix,sainz,williams,19.0,19.0,20,20.0,0.0,19.046698423193497,0.0
+2025,11,Austrian Grand Prix,stroll,aston_martin,16.0,16.0,14,13.0,-1.0,13.552519130910817,1.0
+2025,11,Austrian Grand Prix,tsunoda,red_bull,18.0,18.0,16,9.0,-7.0,11.751794198545177,7.0
+2025,12,British Grand Prix,albon,williams,13.0,14.0,8,16.0,8.0,13.656448939185434,8.0
+2025,12,British Grand Prix,alonso,aston_martin,7.0,9.0,9,8.0,-1.0,9.47397205427127,1.0
+2025,12,British Grand Prix,antonelli,mercedes,10.0,7.0,16,7.0,-9.0,9.383036650026233,9.0
+2025,12,British Grand Prix,bearman,haas,18.0,8.0,11,11.0,0.0,12.093907876339866,0.0
+2025,12,British Grand Prix,bortoleto,sauber,16.0,17.0,18,20.0,2.0,18.892451846545423,2.0
+2025,12,British Grand Prix,colapinto,alpine,20.0,20.0,20,19.0,-1.0,18.76581155889643,1.0
+2025,12,British Grand Prix,gasly,alpine,8.0,10.0,6,10.0,4.0,11.332812863744728,4.0
+2025,12,British Grand Prix,hadjar,rb,12.0,13.0,17,13.0,-4.0,12.302164015026058,4.0
+2025,12,British Grand Prix,hamilton,ferrari,5.0,5.0,4,2.0,-2.0,5.07754264631975,2.0
+2025,12,British Grand Prix,hulkenberg,sauber,19.0,19.0,3,17.0,14.0,14.83670079033994,14.0
+2025,12,British Grand Prix,lawson,rb,15.0,16.0,19,18.0,-1.0,17.942186903738005,1.0
+2025,12,British Grand Prix,leclerc,ferrari,6.0,6.0,14,3.0,-11.0,5.696519267820849,11.0
+2025,12,British Grand Prix,max_verstappen,red_bull,1.0,1.0,5,6.0,1.0,6.562158965800859,1.0
+2025,12,British Grand Prix,norris,mclaren,3.0,3.0,1,4.0,3.0,5.723307555250478,3.0
+2025,12,British Grand Prix,ocon,haas,14.0,15.0,13,15.0,2.0,13.62470411944787,2.0
+2025,12,British Grand Prix,piastri,mclaren,2.0,2.0,2,1.0,-1.0,4.916282927794928,1.0
+2025,12,British Grand Prix,russell,mercedes,4.0,4.0,10,5.0,-5.0,6.353836332417978,5.0
+2025,12,British Grand Prix,sainz,williams,9.0,11.0,12,12.0,0.0,12.130031150447676,0.0
+2025,12,British Grand Prix,stroll,aston_martin,17.0,18.0,7,14.0,7.0,13.557606876912057,7.0
+2025,12,British Grand Prix,tsunoda,red_bull,11.0,12.0,15,9.0,-6.0,10.49975289122123,6.0
+2025,13,Belgian Grand Prix,albon,williams,5.0,5.0,6,6.0,0.0,8.726715854298307,0.0
+2025,13,Belgian Grand Prix,alonso,aston_martin,20.0,19.0,17,19.0,2.0,13.987609047591747,2.0
+2025,13,Belgian Grand Prix,antonelli,mercedes,19.0,18.0,16,11.0,-5.0,11.466269872753355,5.0
+2025,13,Belgian Grand Prix,bearman,haas,12.0,12.0,11,15.0,4.0,12.451299671024687,4.0
+2025,13,Belgian Grand Prix,bortoleto,sauber,10.0,10.0,9,12.0,3.0,11.886339313611192,3.0
+2025,13,Belgian Grand Prix,colapinto,alpine,15.0,17.0,19,20.0,1.0,14.131655540012266,1.0
+2025,13,Belgian Grand Prix,gasly,alpine,13.0,13.0,10,13.0,3.0,11.911707263072909,3.0
+2025,13,Belgian Grand Prix,hadjar,rb,8.0,8.0,20,10.0,-10.0,10.918684796472471,10.0
+2025,13,Belgian Grand Prix,hamilton,ferrari,18.0,16.0,7,8.0,1.0,10.272316642188832,1.0
+2025,13,Belgian Grand Prix,hulkenberg,sauber,14.0,14.0,12,16.0,4.0,12.596435581458378,4.0
+2025,13,Belgian Grand Prix,lawson,rb,9.0,9.0,8,9.0,1.0,10.875984041179388,1.0
+2025,13,Belgian Grand Prix,leclerc,ferrari,3.0,3.0,3,2.0,-1.0,5.5062972572168825,1.0
+2025,13,Belgian Grand Prix,max_verstappen,red_bull,4.0,4.0,4,5.0,1.0,8.174872464691573,1.0
+2025,13,Belgian Grand Prix,norris,mclaren,1.0,1.0,2,3.0,1.0,5.578598492505612,1.0
+2025,13,Belgian Grand Prix,ocon,haas,11.0,11.0,15,14.0,-1.0,12.116268150185675,1.0
+2025,13,Belgian Grand Prix,piastri,mclaren,2.0,2.0,1,1.0,0.0,5.316123662677164,0.0
+2025,13,Belgian Grand Prix,russell,mercedes,6.0,6.0,5,4.0,-1.0,7.43921395373901,1.0
+2025,13,Belgian Grand Prix,sainz,williams,17.0,15.0,18,17.0,-1.0,13.243125063988712,1.0
+2025,13,Belgian Grand Prix,stroll,aston_martin,16.0,20.0,14,18.0,4.0,13.483848609178013,4.0
+2025,13,Belgian Grand Prix,tsunoda,red_bull,7.0,7.0,13,7.0,-6.0,9.704915183708978,6.0
+2025,14,Hungarian Grand Prix,albon,williams,19.0,20.0,15,19.0,4.0,14.609965213616888,4.0
+2025,14,Hungarian Grand Prix,alonso,aston_martin,5.0,5.0,5,5.0,0.0,7.75818274063416,0.0
+2025,14,Hungarian Grand Prix,antonelli,mercedes,15.0,15.0,10,11.0,1.0,11.196132037159796,1.0
+2025,14,Hungarian Grand Prix,bearman,haas,11.0,11.0,20,14.0,-6.0,12.548032164960613,6.0
+2025,14,Hungarian Grand Prix,bortoleto,sauber,7.0,7.0,6,9.0,3.0,10.680869339234652,3.0
+2025,14,Hungarian Grand Prix,colapinto,alpine,14.0,14.0,18,16.0,-2.0,13.79512101110516,2.0
+2025,14,Hungarian Grand Prix,gasly,alpine,16.0,17.0,19,17.0,-2.0,13.970219207141847,2.0
+2025,14,Hungarian Grand Prix,hadjar,rb,10.0,10.0,11,12.0,1.0,11.643898404561822,1.0
+2025,14,Hungarian Grand Prix,hamilton,ferrari,12.0,12.0,12,6.0,-6.0,8.360489180571658,6.0
+2025,14,Hungarian Grand Prix,hulkenberg,sauber,18.0,19.0,13,18.0,5.0,14.28737181427439,5.0
+2025,14,Hungarian Grand Prix,lawson,rb,9.0,9.0,8,10.0,2.0,11.040330737064904,2.0
+2025,14,Hungarian Grand Prix,leclerc,ferrari,1.0,1.0,4,1.0,-3.0,3.4068795025229184,3.0
+2025,14,Hungarian Grand Prix,max_verstappen,red_bull,8.0,8.0,9,8.0,-1.0,8.718613868326214,1.0
+2025,14,Hungarian Grand Prix,norris,mclaren,3.0,3.0,1,3.0,2.0,4.892774920500985,2.0
+2025,14,Hungarian Grand Prix,ocon,haas,17.0,18.0,16,20.0,4.0,14.760924789677329,4.0
+2025,14,Hungarian Grand Prix,piastri,mclaren,2.0,2.0,2,2.0,0.0,4.476147443878429,0.0
+2025,14,Hungarian Grand Prix,russell,mercedes,4.0,4.0,3,4.0,1.0,6.267836163117748,1.0
+2025,14,Hungarian Grand Prix,sainz,williams,13.0,13.0,14,15.0,1.0,12.994311580699769,1.0
+2025,14,Hungarian Grand Prix,stroll,aston_martin,6.0,6.0,7,7.0,0.0,8.60069894368207,0.0
+2025,14,Hungarian Grand Prix,tsunoda,red_bull,20.0,16.0,17,13.0,-4.0,12.080083200208628,4.0
+2025,15,Dutch Grand Prix,albon,williams,15.0,15.0,5,15.0,10.0,13.82418996457804,10.0
+2025,15,Dutch Grand Prix,alonso,aston_martin,10.0,10.0,8,8.0,0.0,10.403941014940555,0.0
+2025,15,Dutch Grand Prix,antonelli,mercedes,11.0,11.0,16,7.0,-9.0,10.384631096748572,9.0
+2025,15,Dutch Grand Prix,bearman,haas,20.0,19.0,6,19.0,13.0,14.870297603844865,13.0
+2025,15,Dutch Grand Prix,bortoleto,sauber,13.0,13.0,15,14.0,-1.0,13.723999045440001,1.0
+2025,15,Dutch Grand Prix,colapinto,alpine,16.0,16.0,11,17.0,6.0,14.608440668029969,6.0
+2025,15,Dutch Grand Prix,gasly,alpine,14.0,14.0,17,13.0,-4.0,13.317545328390231,4.0
+2025,15,Dutch Grand Prix,hadjar,rb,4.0,4.0,3,6.0,3.0,8.485284854287688,3.0
+2025,15,Dutch Grand Prix,hamilton,ferrari,7.0,7.0,20,20.0,0.0,17.776013430496803,0.0
+2025,15,Dutch Grand Prix,hulkenberg,sauber,17.0,17.0,14,16.0,2.0,13.875350279635517,2.0
+2025,15,Dutch Grand Prix,lawson,rb,8.0,8.0,12,9.0,-3.0,10.559027360451893,3.0
+2025,15,Dutch Grand Prix,leclerc,ferrari,6.0,6.0,19,3.0,-16.0,5.716915147189179,16.0
+2025,15,Dutch Grand Prix,max_verstappen,red_bull,3.0,3.0,2,4.0,2.0,6.843531104999,2.0
+2025,15,Dutch Grand Prix,norris,mclaren,2.0,2.0,18,2.0,-16.0,4.198992566125902,16.0
+2025,15,Dutch Grand Prix,ocon,haas,18.0,18.0,10,18.0,8.0,14.774945047787808,8.0
+2025,15,Dutch Grand Prix,piastri,mclaren,1.0,1.0,1,1.0,0.0,3.86275566681811,0.0
+2025,15,Dutch Grand Prix,russell,mercedes,5.0,5.0,4,5.0,1.0,6.944504109796894,1.0
+2025,15,Dutch Grand Prix,sainz,williams,9.0,9.0,13,11.0,-2.0,11.23335603608945,2.0
+2025,15,Dutch Grand Prix,stroll,aston_martin,19.0,20.0,7,12.0,5.0,12.891033286442239,5.0
+2025,15,Dutch Grand Prix,tsunoda,red_bull,12.0,12.0,9,10.0,1.0,11.160871864276054,1.0
+2025,16,Italian Grand Prix,albon,williams,14.0,14.0,7,13.0,6.0,13.003092274813996,6.0
+2025,16,Italian Grand Prix,alonso,aston_martin,8.0,9.0,19,8.0,-11.0,9.779222985385406,11.0
+2025,16,Italian Grand Prix,antonelli,mercedes,6.0,7.0,9,7.0,-2.0,8.708005429705201,2.0
+2025,16,Italian Grand Prix,bearman,haas,11.0,11.0,12,11.0,-1.0,12.072101324467017,1.0
+2025,16,Italian Grand Prix,bortoleto,sauber,7.0,8.0,8,10.0,2.0,11.746035645178695,2.0
+2025,16,Italian Grand Prix,colapinto,alpine,17.0,18.0,17,18.0,1.0,14.659151971345135,1.0
+2025,16,Italian Grand Prix,gasly,alpine,20.0,19.0,16,19.0,3.0,14.912579717898577,3.0
+2025,16,Italian Grand Prix,hadjar,rb,19.0,16.0,10,16.0,6.0,13.897856558409444,6.0
+2025,16,Italian Grand Prix,hamilton,ferrari,10.0,5.0,6,4.0,-2.0,5.797176816511772,2.0
+2025,16,Italian Grand Prix,hulkenberg,sauber,12.0,12.0,20,20.0,0.0,18.584913499218285,0.0
+2025,16,Italian Grand Prix,lawson,rb,18.0,20.0,14,17.0,3.0,14.192597743352756,3.0
+2025,16,Italian Grand Prix,leclerc,ferrari,4.0,4.0,4,3.0,-1.0,5.219523271497468,1.0
+2025,16,Italian Grand Prix,max_verstappen,red_bull,1.0,1.0,1,5.0,4.0,5.983579646650179,4.0
+2025,16,Italian Grand Prix,norris,mclaren,2.0,2.0,2,1.0,-1.0,4.424340172702515,1.0
+2025,16,Italian Grand Prix,ocon,haas,15.0,15.0,15,14.0,-1.0,13.754823114750774,1.0
+2025,16,Italian Grand Prix,piastri,mclaren,3.0,3.0,3,2.0,-1.0,4.853235078162643,1.0
+2025,16,Italian Grand Prix,russell,mercedes,5.0,6.0,5,6.0,1.0,7.546873215390995,1.0
+2025,16,Italian Grand Prix,sainz,williams,13.0,13.0,11,12.0,1.0,12.888200587126104,1.0
+2025,16,Italian Grand Prix,stroll,aston_martin,16.0,17.0,18,15.0,-3.0,13.817358290180142,3.0
+2025,16,Italian Grand Prix,tsunoda,red_bull,9.0,10.0,13,9.0,-4.0,9.96027356018162,4.0
+2025,17,Azerbaijan Grand Prix,albon,williams,19.0,19.0,13,14.0,1.0,13.79193187840769,1.0
+2025,17,Azerbaijan Grand Prix,alonso,aston_martin,11.0,11.0,15,10.0,-5.0,10.98843311143345,5.0
+2025,17,Azerbaijan Grand Prix,antonelli,mercedes,4.0,4.0,4,3.0,-1.0,7.3625997475033405,1.0
+2025,17,Azerbaijan Grand Prix,bearman,haas,15.0,15.0,12,15.0,3.0,13.983020333051613,3.0
+2025,17,Azerbaijan Grand Prix,bortoleto,sauber,13.0,13.0,11,13.0,2.0,13.410280861072522,2.0
+2025,17,Azerbaijan Grand Prix,colapinto,alpine,16.0,16.0,19,18.0,-1.0,14.656313255036867,1.0
+2025,17,Azerbaijan Grand Prix,gasly,alpine,18.0,18.0,18,17.0,-1.0,14.65344695139768,1.0
+2025,17,Azerbaijan Grand Prix,hadjar,rb,8.0,8.0,10,11.0,1.0,11.096559417360304,1.0
+2025,17,Azerbaijan Grand Prix,hamilton,ferrari,12.0,12.0,8,9.0,1.0,8.959645819332604,1.0
+2025,17,Azerbaijan Grand Prix,hulkenberg,sauber,17.0,17.0,16,19.0,3.0,14.799106370428937,3.0
+2025,17,Azerbaijan Grand Prix,lawson,rb,3.0,3.0,5,7.0,2.0,8.609314924341735,2.0
+2025,17,Azerbaijan Grand Prix,leclerc,ferrari,10.0,10.0,9,8.0,-1.0,8.804738044852023,1.0
+2025,17,Azerbaijan Grand Prix,max_verstappen,red_bull,1.0,1.0,1,1.0,0.0,4.544626697302329,0.0
+2025,17,Azerbaijan Grand Prix,norris,mclaren,7.0,7.0,7,2.0,-5.0,6.2441049386605165,5.0
+2025,17,Azerbaijan Grand Prix,ocon,haas,20.0,20.0,14,16.0,2.0,14.446696284400488,2.0
+2025,17,Azerbaijan Grand Prix,piastri,mclaren,9.0,9.0,20,20.0,0.0,16.826849061328957,0.0
+2025,17,Azerbaijan Grand Prix,russell,mercedes,5.0,5.0,2,4.0,2.0,7.380283947717752,2.0
+2025,17,Azerbaijan Grand Prix,sainz,williams,2.0,2.0,3,6.0,3.0,8.12493835194756,3.0
+2025,17,Azerbaijan Grand Prix,stroll,aston_martin,14.0,14.0,17,12.0,-5.0,12.86184143275498,5.0
+2025,17,Azerbaijan Grand Prix,tsunoda,red_bull,6.0,6.0,6,5.0,-1.0,7.955903294627161,1.0
+2025,18,Singapore Grand Prix,albon,williams,20.0,19.0,14,14.0,0.0,13.090247209965835,0.0
+2025,18,Singapore Grand Prix,alonso,aston_martin,10.0,10.0,7,8.0,1.0,10.624005441173002,1.0
+2025,18,Singapore Grand Prix,antonelli,mercedes,4.0,4.0,5,7.0,2.0,7.3285365308338175,2.0
+2025,18,Singapore Grand Prix,bearman,haas,9.0,9.0,9,11.0,2.0,11.661857356867557,2.0
+2025,18,Singapore Grand Prix,bortoleto,sauber,14.0,14.0,17,18.0,1.0,14.567993649325606,1.0
+2025,18,Singapore Grand Prix,colapinto,alpine,16.0,16.0,16,19.0,3.0,14.659697610285845,3.0
+2025,18,Singapore Grand Prix,gasly,alpine,19.0,18.0,19,17.0,-2.0,14.565208343152378,2.0
+2025,18,Singapore Grand Prix,hadjar,rb,8.0,8.0,11,9.0,-2.0,10.793972509876141,2.0
+2025,18,Singapore Grand Prix,hamilton,ferrari,6.0,6.0,8,5.0,-3.0,6.86628299792274,3.0
+2025,18,Singapore Grand Prix,hulkenberg,sauber,11.0,11.0,20,13.0,-7.0,12.85667203598831,7.0
+2025,18,Singapore Grand Prix,lawson,rb,12.0,12.0,15,12.0,-3.0,12.343882030989576,3.0
+2025,18,Singapore Grand Prix,leclerc,ferrari,7.0,7.0,6,6.0,0.0,7.092383760310067,0.0
+2025,18,Singapore Grand Prix,max_verstappen,red_bull,2.0,2.0,2,1.0,-1.0,3.5814926376109293,1.0
+2025,18,Singapore Grand Prix,norris,mclaren,5.0,5.0,3,4.0,1.0,6.214332361622167,1.0
+2025,18,Singapore Grand Prix,ocon,haas,17.0,17.0,18,20.0,2.0,15.03760885667006,2.0
+2025,18,Singapore Grand Prix,piastri,mclaren,3.0,3.0,4,3.0,-1.0,5.367380204617588,1.0
+2025,18,Singapore Grand Prix,russell,mercedes,1.0,1.0,1,2.0,1.0,4.994000446441887,1.0
+2025,18,Singapore Grand Prix,sainz,williams,18.0,20.0,10,15.0,5.0,13.163153181605347,5.0
+2025,18,Singapore Grand Prix,stroll,aston_martin,15.0,15.0,13,16.0,3.0,13.53183804581088,3.0
+2025,18,Singapore Grand Prix,tsunoda,red_bull,13.0,13.0,12,10.0,-2.0,11.135522778572513,2.0
+2025,19,United States Grand Prix,albon,williams,18.0,19.0,14,17.0,3.0,14.19272750332788,3.0
+2025,19,United States Grand Prix,alonso,aston_martin,10.0,10.0,10,8.0,-2.0,10.128644578644607,2.0
+2025,19,United States Grand Prix,antonelli,mercedes,7.0,7.0,13,7.0,-6.0,8.747707931797414,6.0
+2025,19,United States Grand Prix,bearman,haas,8.0,8.0,9,9.0,0.0,11.120631769362815,0.0
+2025,19,United States Grand Prix,bortoleto,sauber,16.0,16.0,18,19.0,1.0,14.883748414347144,1.0
+2025,19,United States Grand Prix,colapinto,alpine,15.0,15.0,17,16.0,-1.0,13.936517741501499,1.0
+2025,19,United States Grand Prix,gasly,alpine,14.0,14.0,19,13.0,-6.0,13.218427220766378,6.0
+2025,19,United States Grand Prix,hadjar,rb,20.0,20.0,16,15.0,-1.0,13.444519044569365,1.0
+2025,19,United States Grand Prix,hamilton,ferrari,5.0,5.0,4,6.0,2.0,7.15135264850999,2.0
+2025,19,United States Grand Prix,hulkenberg,sauber,11.0,11.0,8,11.0,3.0,12.498669123709988,3.0
+2025,19,United States Grand Prix,lawson,rb,12.0,12.0,11,12.0,1.0,12.501544459449297,1.0
+2025,19,United States Grand Prix,leclerc,ferrari,3.0,3.0,3,4.0,1.0,6.132650795214827,1.0
+2025,19,United States Grand Prix,max_verstappen,red_bull,1.0,1.0,1,1.0,0.0,3.9826860912570616,0.0
+2025,19,United States Grand Prix,norris,mclaren,2.0,2.0,2,2.0,0.0,5.587788749378499,0.0
+2025,19,United States Grand Prix,ocon,haas,17.0,17.0,15,18.0,3.0,14.195494509639978,3.0
+2025,19,United States Grand Prix,piastri,mclaren,6.0,6.0,5,5.0,0.0,6.400659365366277,0.0
+2025,19,United States Grand Prix,russell,mercedes,4.0,4.0,6,3.0,-3.0,5.7790024296057885,3.0
+2025,19,United States Grand Prix,sainz,williams,9.0,9.0,20,20.0,0.0,16.914857910899343,0.0
+2025,19,United States Grand Prix,stroll,aston_martin,19.0,18.0,12,14.0,2.0,13.289308306097984,2.0
+2025,19,United States Grand Prix,tsunoda,red_bull,13.0,13.0,7,10.0,3.0,11.204621724689092,3.0
+2025,20,Mexico City Grand Prix,albon,williams,17.0,17.0,12,16.0,4.0,14.083635136584665,4.0
+2025,20,Mexico City Grand Prix,alonso,aston_martin,14.0,14.0,18,13.0,-5.0,12.65407761874974,5.0
+2025,20,Mexico City Grand Prix,antonelli,mercedes,6.0,6.0,6,7.0,1.0,7.474335336315972,1.0
+2025,20,Mexico City Grand Prix,bearman,haas,9.0,10.0,4,11.0,7.0,11.317522460560163,7.0
+2025,20,Mexico City Grand Prix,bortoleto,sauber,16.0,16.0,10,19.0,9.0,15.192208390171178,9.0
+2025,20,Mexico City Grand Prix,colapinto,alpine,20.0,20.0,16,18.0,2.0,14.575103017036323,2.0
+2025,20,Mexico City Grand Prix,gasly,alpine,18.0,18.0,15,17.0,2.0,14.543574006159673,2.0
+2025,20,Mexico City Grand Prix,hadjar,rb,8.0,9.0,13,10.0,-3.0,11.05546354770128,3.0
+2025,20,Mexico City Grand Prix,hamilton,ferrari,3.0,3.0,8,4.0,-4.0,4.598433815671218,4.0
+2025,20,Mexico City Grand Prix,hulkenberg,sauber,13.0,13.0,19,20.0,1.0,18.406870989677177,1.0
+2025,20,Mexico City Grand Prix,lawson,rb,15.0,15.0,20,14.0,-6.0,13.52062356219129,6.0
+2025,20,Mexico City Grand Prix,leclerc,ferrari,2.0,2.0,2,1.0,-1.0,4.162938490985531,1.0
+2025,20,Mexico City Grand Prix,max_verstappen,red_bull,5.0,5.0,3,2.0,-1.0,4.324273654664762,1.0
+2025,20,Mexico City Grand Prix,norris,mclaren,1.0,1.0,1,3.0,2.0,4.3695190659184595,2.0
+2025,20,Mexico City Grand Prix,ocon,haas,11.0,12.0,9,12.0,3.0,12.563816098099919,3.0
+2025,20,Mexico City Grand Prix,piastri,mclaren,7.0,8.0,5,6.0,1.0,7.199872496165857,1.0
+2025,20,Mexico City Grand Prix,russell,mercedes,4.0,4.0,7,5.0,-2.0,5.309590606253354,2.0
+2025,20,Mexico City Grand Prix,sainz,williams,12.0,7.0,17,9.0,-8.0,10.369078586911051,8.0
+2025,20,Mexico City Grand Prix,stroll,aston_martin,19.0,19.0,14,15.0,1.0,13.753339667935814,1.0
+2025,20,Mexico City Grand Prix,tsunoda,red_bull,10.0,11.0,11,8.0,-3.0,10.072996563281293,3.0
+2025,21,São Paulo Grand Prix,albon,williams,12.0,12.0,11,12.0,1.0,12.1144625023808,1.0
+2025,21,São Paulo Grand Prix,alonso,aston_martin,11.0,11.0,14,11.0,-3.0,11.094891816425243,3.0
+2025,21,São Paulo Grand Prix,antonelli,mercedes,2.0,2.0,2,4.0,2.0,6.800921487945645,2.0
+2025,21,São Paulo Grand Prix,bearman,haas,8.0,8.0,6,8.0,2.0,9.978832683700492,2.0
+2025,21,São Paulo Grand Prix,bortoleto,sauber,18.0,,20,19.0,-1.0,15.521237716391944,1.0
+2025,21,São Paulo Grand Prix,colapinto,alpine,16.0,18.0,15,18.0,3.0,14.420416929720838,3.0
+2025,21,São Paulo Grand Prix,gasly,alpine,9.0,9.0,10,10.0,0.0,10.428912083523125,0.0
+2025,21,São Paulo Grand Prix,hadjar,rb,5.0,5.0,8,6.0,-2.0,8.76021921780495,2.0
+2025,21,São Paulo Grand Prix,hamilton,ferrari,13.0,13.0,18,9.0,-9.0,10.04974758206286,9.0
+2025,21,São Paulo Grand Prix,hulkenberg,sauber,10.0,10.0,9,13.0,4.0,12.153738238193867,4.0
+2025,21,São Paulo Grand Prix,lawson,rb,7.0,7.0,7,7.0,0.0,9.866008113796871,0.0
+2025,21,São Paulo Grand Prix,leclerc,ferrari,3.0,3.0,19,20.0,1.0,18.852558390324397,1.0
+2025,21,São Paulo Grand Prix,max_verstappen,red_bull,19.0,16.0,3,5.0,2.0,7.9548559370040115,2.0
+2025,21,São Paulo Grand Prix,norris,mclaren,1.0,1.0,1,1.0,0.0,4.387100561872912,0.0
+2025,21,São Paulo Grand Prix,ocon,haas,20.0,17.0,12,17.0,5.0,14.240482139966252,5.0
+2025,21,São Paulo Grand Prix,piastri,mclaren,4.0,4.0,5,2.0,-3.0,6.036186618378846,3.0
+2025,21,São Paulo Grand Prix,russell,mercedes,6.0,6.0,4,3.0,-1.0,6.3698934456653085,1.0
+2025,21,São Paulo Grand Prix,sainz,williams,15.0,15.0,13,15.0,2.0,12.984669401936277,2.0
+2025,21,São Paulo Grand Prix,stroll,aston_martin,14.0,14.0,16,16.0,0.0,13.009285790128718,0.0
+2025,21,São Paulo Grand Prix,tsunoda,red_bull,17.0,19.0,17,14.0,-3.0,12.537366960832607,3.0
+2025,22,Las Vegas Grand Prix,albon,williams,16.0,16.0,16,18.0,2.0,14.18942235687884,2.0
+2025,22,Las Vegas Grand Prix,alonso,aston_martin,7.0,7.0,11,7.0,-4.0,9.049374746332793,4.0
+2025,22,Las Vegas Grand Prix,antonelli,mercedes,17.0,17.0,3,10.0,7.0,10.992872019137419,7.0
+2025,22,Las Vegas Grand Prix,bearman,haas,14.0,14.0,10,14.0,4.0,12.405709856438596,4.0
+2025,22,Las Vegas Grand Prix,bortoleto,sauber,18.0,18.0,17,19.0,2.0,15.366872165935197,2.0
+2025,22,Las Vegas Grand Prix,colapinto,alpine,15.0,15.0,15,17.0,2.0,14.117646418819568,2.0
+2025,22,Las Vegas Grand Prix,gasly,alpine,10.0,10.0,13,12.0,-1.0,12.115468295413084,1.0
+2025,22,Las Vegas Grand Prix,hadjar,rb,8.0,8.0,6,11.0,5.0,11.150903876150794,5.0
+2025,22,Las Vegas Grand Prix,hamilton,ferrari,19.0,20.0,8,9.0,1.0,10.257275897481778,1.0
+2025,22,Las Vegas Grand Prix,hulkenberg,sauber,11.0,11.0,7,16.0,9.0,13.083238563104405,9.0
+2025,22,Las Vegas Grand Prix,lawson,rb,6.0,6.0,14,8.0,-6.0,9.379078234142852,6.0
+2025,22,Las Vegas Grand Prix,leclerc,ferrari,9.0,9.0,4,5.0,1.0,7.532369896567741,1.0
+2025,22,Las Vegas Grand Prix,max_verstappen,red_bull,2.0,2.0,1,1.0,0.0,3.462275320851992,0.0
+2025,22,Las Vegas Grand Prix,norris,mclaren,1.0,1.0,19,2.0,-17.0,3.581361541886868,17.0
+2025,22,Las Vegas Grand Prix,ocon,haas,13.0,13.0,9,15.0,6.0,12.944489033865413,6.0
+2025,22,Las Vegas Grand Prix,piastri,mclaren,5.0,5.0,20,3.0,-17.0,5.899853102906517,17.0
+2025,22,Las Vegas Grand Prix,russell,mercedes,4.0,4.0,2,4.0,2.0,6.331263643034428,2.0
+2025,22,Las Vegas Grand Prix,sainz,williams,3.0,3.0,5,6.0,1.0,8.799396915811474,1.0
+2025,22,Las Vegas Grand Prix,stroll,aston_martin,12.0,12.0,18,20.0,2.0,18.647216093291114,2.0
+2025,22,Las Vegas Grand Prix,tsunoda,red_bull,20.0,19.0,12,13.0,1.0,12.148227917790143,1.0
+2025,23,Qatar Grand Prix,albon,williams,14.0,15.0,11,15.0,4.0,13.317631796087472,4.0
+2025,23,Qatar Grand Prix,alonso,aston_martin,8.0,8.0,7,9.0,2.0,9.602983072494615,2.0
+2025,23,Qatar Grand Prix,antonelli,mercedes,5.0,5.0,5,5.0,0.0,7.747510055933896,0.0
+2025,23,Qatar Grand Prix,bearman,haas,13.0,13.0,19,13.0,-6.0,11.646092428850181,6.0
+2025,23,Qatar Grand Prix,bortoleto,sauber,19.0,14.0,13,19.0,6.0,14.712155815392652,6.0
+2025,23,Qatar Grand Prix,colapinto,alpine,20.0,20.0,14,18.0,4.0,14.563405945538964,4.0
+2025,23,Qatar Grand Prix,gasly,alpine,9.0,9.0,16,10.0,-6.0,10.277838694690997,6.0
+2025,23,Qatar Grand Prix,hadjar,rb,6.0,6.0,18,7.0,-11.0,9.235053777179502,11.0
+2025,23,Qatar Grand Prix,hamilton,ferrari,17.0,18.0,12,11.0,-1.0,11.467344479750132,1.0
+2025,23,Qatar Grand Prix,hulkenberg,sauber,11.0,11.0,20,20.0,0.0,17.443586754539187,0.0
+2025,23,Qatar Grand Prix,lawson,rb,12.0,12.0,9,14.0,5.0,12.248583345870115,5.0
+2025,23,Qatar Grand Prix,leclerc,ferrari,10.0,10.0,8,6.0,-2.0,8.524326916629345,2.0
+2025,23,Qatar Grand Prix,max_verstappen,red_bull,3.0,3.0,1,1.0,0.0,4.51116776802269,0.0
+2025,23,Qatar Grand Prix,norris,mclaren,2.0,2.0,4,3.0,-1.0,5.797643784915999,1.0
+2025,23,Qatar Grand Prix,ocon,haas,16.0,17.0,15,16.0,1.0,13.794688238920175,1.0
+2025,23,Qatar Grand Prix,piastri,mclaren,1.0,1.0,2,2.0,0.0,5.714286647299069,0.0
+2025,23,Qatar Grand Prix,russell,mercedes,4.0,4.0,6,4.0,-2.0,6.6760772315790575,2.0
+2025,23,Qatar Grand Prix,sainz,williams,7.0,7.0,3,8.0,5.0,9.563807080090273,5.0
+2025,23,Qatar Grand Prix,stroll,aston_martin,18.0,19.0,17,17.0,0.0,13.966063389673215,0.0
+2025,23,Qatar Grand Prix,tsunoda,red_bull,15.0,16.0,10,12.0,2.0,11.620416009240818,2.0
+2025,24,Abu Dhabi Grand Prix,albon,williams,17.0,17.0,16,17.0,1.0,14.010071611459278,1.0
+2025,24,Abu Dhabi Grand Prix,alonso,aston_martin,6.0,6.0,6,6.0,0.0,7.840878315769653,0.0
+2025,24,Abu Dhabi Grand Prix,antonelli,mercedes,14.0,14.0,15,8.0,-7.0,9.956471506581224,7.0
+2025,24,Abu Dhabi Grand Prix,bearman,haas,11.0,11.0,12,13.0,1.0,11.779153894164608,1.0
+2025,24,Abu Dhabi Grand Prix,bortoleto,sauber,7.0,7.0,11,12.0,1.0,11.221989559470433,1.0
+2025,24,Abu Dhabi Grand Prix,colapinto,alpine,20.0,20.0,20,19.0,-1.0,14.790581466635789,1.0
+2025,24,Abu Dhabi Grand Prix,gasly,alpine,19.0,19.0,19,18.0,-1.0,14.646166511348532,1.0
+2025,24,Abu Dhabi Grand Prix,hadjar,rb,9.0,9.0,17,10.0,-7.0,10.846418650080077,7.0
+2025,24,Abu Dhabi Grand Prix,hamilton,ferrari,16.0,16.0,8,9.0,1.0,10.369462501619283,1.0
+2025,24,Abu Dhabi Grand Prix,hulkenberg,sauber,18.0,18.0,9,20.0,11.0,14.88745873902581,11.0
+2025,24,Abu Dhabi Grand Prix,lawson,rb,13.0,13.0,18,15.0,-3.0,12.861022763612413,3.0
+2025,24,Abu Dhabi Grand Prix,leclerc,ferrari,5.0,5.0,4,4.0,0.0,5.524137531065465,0.0
+2025,24,Abu Dhabi Grand Prix,max_verstappen,red_bull,1.0,1.0,1,1.0,0.0,3.7698549543705653,0.0
+2025,24,Abu Dhabi Grand Prix,norris,mclaren,2.0,2.0,3,2.0,-1.0,4.826568395678176,1.0
+2025,24,Abu Dhabi Grand Prix,ocon,haas,8.0,8.0,7,11.0,4.0,10.952398791349044,4.0
+2025,24,Abu Dhabi Grand Prix,piastri,mclaren,3.0,3.0,2,3.0,1.0,5.3355441789915785,1.0
+2025,24,Abu Dhabi Grand Prix,russell,mercedes,4.0,4.0,5,5.0,0.0,5.610164129347351,0.0
+2025,24,Abu Dhabi Grand Prix,sainz,williams,12.0,12.0,13,14.0,1.0,11.94417381472751,1.0
+2025,24,Abu Dhabi Grand Prix,stroll,aston_martin,15.0,15.0,10,16.0,6.0,13.29718520992259,6.0
+2025,24,Abu Dhabi Grand Prix,tsunoda,red_bull,10.0,10.0,14,7.0,-7.0,9.760964524345146,7.0
